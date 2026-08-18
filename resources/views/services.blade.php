@@ -304,133 +304,129 @@
 <!-- SERVICES END -->
 
 
-  <!-- Pourquoi choisir Supreme IT -->
-  <div class="tp-bs-choose pt-100 pb-80">
+ <!-- Pourquoi choisir Supreme IT -->
+<div class="tp-bs-choose pt-100 pb-80">
 
-     <div class="container">
+   <div class="container">
 
-        <div class="row justify-content-center mb-5">
+      <div class="row justify-content-center mb-5">
 
-           <div class="col-lg-8 text-center">
+         <div class="col-lg-8 text-center">
 
-              <span class="text-primary fw-bold">
-                 Pourquoi nous choisir ?
-              </span>
+            <span class="text-primary fw-bold">
+               Pourquoi nous choisir ?
+            </span>
 
-              <h2 class="mt-3 mb-3">
-                 Pourquoi choisir Supreme IT ?
-              </h2>
+            <h2 class="mt-3 mb-3">
+               Pourquoi choisir Supreme IT ?
+            </h2>
 
-              <p>
-                 Nous accompagnons les entreprises dans leur transformation numérique
-                 grâce à des solutions fiables, innovantes et adaptées à leurs besoins.
-              </p>
+            <p>
+               Nous accompagnons les entreprises dans leur transformation numérique
+               grâce à des solutions fiables, innovantes et adaptées à leurs besoins.
+            </p>
 
-           </div>
+         </div>
 
-        </div>
-
-
-        <div class="row">
-
-           <!-- Équipe -->
-           <div class="col-lg-3 col-md-6 mb-4">
-
-              <div class="tp-bs-service-box text-center pt-40 pb-40 h-100">
-
-                 <div class="tp-bs-sv-icon mb-3">
-                    <i class="fas fa-users fa-3x text-primary"></i>
-                 </div>
-
-                 <h4>
-                    Équipe qualifiée
-                 </h4>
-
-                 <p>
-                    Une équipe expérimentée dédiée à la réussite de vos projets.
-                 </p>
-
-              </div>
-
-           </div>
+      </div>
 
 
-           <!-- Solutions -->
-           <div class="col-lg-3 col-md-6 mb-4">
+      <div class="row">
 
-              <div class="tp-bs-service-box text-center pt-40 pb-40 h-100">
+         <!-- Équipe -->
+         <div class="col-lg-3 col-md-6 mb-4">
 
-                 <div class="tp-bs-sv-icon mb-3">
-                    <i class="fas fa-lightbulb fa-3x text-primary"></i>
-                 </div>
+            <div class="tp-bs-service-box text-center pt-40 pb-40 h-100">
 
-                 <h4>
-                    Solutions sur mesure
-                 </h4>
+               <div class="tp-bs-sv-icon mb-3">
+                  <i class="fas fa-users fa-3x text-primary"></i>
+               </div>
 
-                 <p>
-                    Des solutions personnalisées adaptées à vos besoins et à votre activité.
-                 </p>
+               <h4>
+                  Équipe qualifiée
+               </h4>
 
-              </div>
+               <p>
+                  Une équipe expérimentée dédiée à la réussite de vos projets.
+               </p>
 
-           </div>
+            </div>
 
-
-           <!-- Technologies -->
-           <div class="col-lg-3 col-md-6 mb-4">
-
-              <div class="tp-bs-service-box text-center pt-40 pb-40 h-100">
-
-                 <div class="tp-bs-sv-icon mb-3">
-                    <i class="fas fa-laptop-code fa-3x text-primary"></i>
-                 </div>
-
-                 <h4>
-                    Technologies modernes
-                 </h4>
-
-                 <p>
-                    Nous utilisons des technologies récentes pour garantir performance et sécurité.
-                 </p>
-
-              </div>
-
-           </div>
+         </div>
 
 
-           <!-- Support -->
-           <div class="col-lg-3 col-md-6 mb-4">
+         <!-- Solutions -->
+         <div class="col-lg-3 col-md-6 mb-4">
 
-              <div class="tp-bs-service-box text-center pt-40 pb-40 h-100">
+            <div class="tp-bs-service-box text-center pt-40 pb-40 h-100">
 
-                 <div class="tp-bs-service-box text-center pt-40 pb-40 h-100">
+               <div class="tp-bs-sv-icon mb-3">
+                  <i class="fas fa-lightbulb fa-3x text-primary"></i>
+               </div>
 
-                    <div class="tp-bs-sv-icon mb-3">
-                       <i class="fas fa-headset fa-3x text-primary"></i>
-                    </div>
+               <h4>
+                  Solutions sur mesure
+               </h4>
 
-                    <h4>
-                       Support réactif
-                    </h4>
+               <p>
+                  Des solutions personnalisées adaptées à vos besoins et à votre activité.
+               </p>
 
-                    <p>
-                       Une assistance rapide et un accompagnement continu
-                       tout au long de votre projet.
-                    </p>
+            </div>
 
-                 </div>
+         </div>
 
-              </div>
 
-           </div>
+         <!-- Technologies -->
+         <div class="col-lg-3 col-md-6 mb-4">
 
-        </div>
+            <div class="tp-bs-service-box text-center pt-40 pb-40 h-100">
 
-     </div>
+               <div class="tp-bs-sv-icon mb-3">
+                  <i class="fas fa-laptop-code fa-3x text-primary"></i>
+               </div>
 
-  </div>
-  <!-- Pourquoi choisir end -->
+               <h4>
+                  Technologies modernes
+               </h4>
+
+               <p>
+                  Nous utilisons des technologies récentes pour garantir performance et sécurité.
+               </p>
+
+            </div>
+
+         </div>
+
+
+         <!-- Support -->
+         <div class="col-lg-3 col-md-6 mb-4">
+
+            <div class="tp-bs-service-box text-center pt-40 pb-40 h-100">
+
+               <div class="tp-bs-sv-icon mb-3">
+                  <i class="fas fa-headset fa-3x text-primary"></i>
+               </div>
+
+               <h4>
+                  Support réactif
+               </h4>
+
+               <p>
+                  Une assistance rapide et un accompagnement continu
+                  tout au long de votre projet.
+               </p>
+
+            </div>
+
+         </div>
+
+      </div>
+
+   </div>
+
+</div>
+<!-- Pourquoi choisir end -->
 
 
   <!-- VIDEO -->
